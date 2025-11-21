@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stok Opname - Toko Laris Jaya</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fef0f5;
+            color: #333;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 100%;
+            overflow-x: auto;
+            box-shadow: 0 4px 12px rgba(255, 153, 204, 0.2);
+            border-radius: 12px;
+            background-color: white;
+            padding: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+            border: 1px solid #f0d6e8;
+            white-space: nowrap;
+        }
+        th {
+            background-color: #ff99cc;
+            color: white;
+            font-weight: bold;
+            font-size: 13px;
+        }
+        tr:nth-child(even) {
+            background-color: #fff5f9;
+        }
+        tr:hover {
+            background-color: #ffe6f2;
+        }
+        .header {
+            text-align: center;
+            background-color: #ff99cc;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        .period {
+            font-size: 16px;
+            margin: 5px 0;
+            font-style: italic;
+        }
+        .footer {
+            text-align: right;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #c77ebd;
+            font-style: italic;
+        }
+        .highlight {
+            background-color: #ffccdd !important;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1> TOKO LARIS JAYA </h1>
+            <p class="period">Jl. Pembangunan No. 87, Jakarta Selatan</p>
+            <p class="period">LAPORAN STOK OPNAME BAHAN BAKU BANGUNAN</p>
+            <p class="period"><strong>Periode: 1 - 31 Agustus 2025</strong></p>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th rowspan="2">No</th>
+                    <th rowspan="2">Kode Barang</th>
+                    <th rowspan="2">Nama Barang</th>
+                    <th rowspan="2">Harga Satuan</th>
+                    <th rowspan="2">Stok Awal<br>(Agustus)</th>
+                    <th colspan="2">1-Agt</th>
+                    <th colspan="2">15-Agt</th>
+                    <th colspan="2">30-Agt</th>
+                    <th>Jumlah<br>Masuk</th>
+                    <th>Jumlah<br>Keluar</th>
+                    <th>Stok Akhir</th>
+                    <th>Nilai<br>Persediaan</th>
+                </tr>
+                <tr>
+                    <th>Masuk</th>
+                    <th>Keluar</th>
+                    <th>Masuk</th>
+                    <th>Keluar</th>
+                    <th>Masuk</th>
+                    <th>Keluar</th>
+                    <th>(unit)</th>
+                    <th>(unit)</th>
+                    <th>(unit)</th>
+                    <th>(Rp)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>CT-001</td>
+                    <td>Cat Tembok (Dulux) 5L</td>
+                    <td>Rp 320.000</td>
+                    <td>40</td>
+                    <td>10</td>
+                    <td>5</td>
+                    <td>0</td>
+                    <td>10</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>10</td>
+                    <td>15</td>
+                    <td>35</td>
+                    <td>11.200.000</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>SM-002</td>
+                    <td>Semen Gresik (50kg)</td>
+                    <td>Rp 75.000</td>
+                    <td>500</td>
+                    <td>100</td>
+                    <td>50</td>
+                    <td>100</td>
+                    <td>80</td>
+                    <td>50</td>
+                    <td>0</td>
+                    <td>250</td>
+                    <td>130</td>
+                    <td>620</td>
+                    <td>46.500.000</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>PS-003</td>
+                    <td>Pasir Bangunan (Truk)</td>
+                    <td>Rp 280.000</td>
+                    <td>10</td>
+                    <td>5</td>
+                    <td>2</td>
+                    <td>5</td>
+                    <td>3</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>10</td>
+                    <td>5</td>
+                    <td>15</td>
+                    <td>4.200.000</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>BS-004</td>
+                    <td>Besi Beton Ø12mm (Lonjor)</td>
+                    <td>Rp 85.000</td>
+                    <td>80</td>
+                    <td>0</td>
+                    <td>10</td>
+                    <td>0</td>
+                    <td>5</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>15</td>
+                    <td>65</td>
+                    <td>5.525.000</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>BT-005</td>
+                    <td>Bata Merah (1000 biji)</td>
+                    <td>Rp 600.000</td>
+                    <td>20</td>
+                    <td>10</td>
+                    <td>5</td>
+                    <td>5</td>
+                    <td>10</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>15</td>
+                    <td>15</td>
+                    <td>20</td>
+                    <td>12.000.000</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>KY-006</td>
+                    <td>Kayu Kamper (Papan)</td>
+                    <td>Rp 180.000</td>
+                    <td>60</td>
+                    <td>10</td>
+                    <td>0</td>
+                    <td>10</td>
+                    <td>5</td>
+                    <td>5</td>
+                    <td>0</td>
+                    <td>25</td>
+                    <td>5</td>
+                    <td>80</td>
+                    <td>14.400.000</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>TP-007</td>
+                    <td>Triplek 12mm</td>
+                    <td>Rp 130.000</td>
+                    <td>30</td>
+                    <td>5</td>
+                    <td>0</td>
+                    <td>5</td>
+                    <td>3</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>10</td>
+                    <td>5</td>
+                    <td>35</td>
+                    <td>4.550.000</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>PL-008</td>
+                    <td>Plester Aci (Sak)</td>
+                    <td>Rp 45.000</td>
+                    <td>100</td>
+                    <td>20</td>
+                    <td>10</td>
+                    <td>10</td>
+                    <td>15</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>30</td>
+                    <td>25</td>
+                    <td>105</td>
+                    <td>4.725.000</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>PP-009</td>
+                    <td>Pipa PVC 1" (Lonjor)</td>
+                    <td>Rp 70.000</td>
+                    <td>40</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>10</td>
+                    <td>5</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>10</td>
+                    <td>5</td>
+                    <td>45</td>
+                    <td>3.150.000</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>KN-010</td>
+                    <td>Keramik 40x40 (Dus)</td>
+                    <td>Rp 95.000</td>
+                    <td>50</td>
+                    <td>10</td>
+                    <td>5</td>
+                    <td>5</td>
+                    <td>10</td>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>15</td>
+                    <td>15</td>
+                    <td>50</td>
+                    <td>4.750.000</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr class="highlight">
+                    <td colspan="4">TOTAL</td>
+                    <td>1.000</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>625</td>
+                    <td>275</td>
+                    <td>1.350</td>
+                    <td><strong>Rp 151.000.000</strong></td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+
+    <div class="footer">
+        <p>Dibuat oleh: Tim Inventaris Toko Laris Jaya | Mahasiswa Desain Web Semester 3</p>
+    </div>
+
+</body>
+</html>
